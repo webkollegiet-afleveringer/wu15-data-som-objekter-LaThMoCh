@@ -37,7 +37,7 @@ services.forEach(service => serviceSection.insertAdjacentHTML("beforeend", `
       <figcaption class="services__figcap">
          <h3 class="services__heading">${service.headline}</h3>
          <p class="services__txt">${service.text}</p>
-         <a class="services__link">${service.linktext}</a>
+         <a href="#" class="services__link">${service.linktext}</a>
       </figcaption>
    </figure>
 `));
@@ -56,8 +56,38 @@ facilities.options.forEach(facility => facilitySection.insertAdjacentHTML("befor
       <img src="${facility.icon}" alt="" class="facilities__icon">
       <h3 class="facilities__heading">${facility.headline}</h3>
       <p class="facilities__txt">${facility.text}</p>
-      <a class="facilities__link">${facility.linktext}</a>
+      <a href="#" class="facilities__link">${facility.linktext}</a>
    </article>
+`));
+
+
+/* --- sites --- */
+
+const sitesSection = document.querySelector(".sites");
+
+sitesSection.insertAdjacentHTML("afterbegin", `
+   <article>
+      <h2 class="sites__heading">${sites.headline}</h2>
+      <p class="sites__txt">${sites.text}</p>
+      <a href="#" class="sites__btn btn"><img src="${sites.btnicon}" alt="" class="btn__icon">Start</a>
+   </article>
+
+   <div class="sites__places-container">
+
+   </div>
+`);
+
+const placesContainer = document.querySelector(".sites__places-container");
+
+sites.places.forEach(places => placesContainer.insertAdjacentHTML("beforeend", `
+   <figure class="sites__place-card place-card">
+      <img src="${places.img}" alt="" class="place-card__img">
+      <figcaption>
+         <h3 class="place-card__name">${places.name}</h3>
+         <p class="place-card__city">${places.city}</p>
+         <a href="#" class="place-card__link">View the Site</a>
+      </figcaption>
+   </figure>
 `));
 
    
