@@ -31,14 +31,34 @@ heroSection.insertAdjacentHTML("afterbegin", heroContent);
 
 const serviceSection = document.querySelector(".services");
 
-services.forEach(service => serviceSection.insertAdjacentHTML("afterbegin", `
-   <article class="services__card">
-      <img src="${services.illustration}" alt="${services.linktext}" class="services__img">
-      <h3>${services.headline}</h3>
-      <p>${services.text}</p>
-      <a>${services.linktext}</a>
+services.forEach(service => serviceSection.insertAdjacentHTML("beforeend", `
+   <figure class="services__fig">
+      <img src="${service.illustration}" alt="${service.linktext}" class="services__img">
+      <figcaption class="services__figcap">
+         <h3 class="services__heading">${service.headline}</h3>
+         <p class="services__txt">${service.text}</p>
+         <a class="services__link">${service.linktext}</a>
+      </figcaption>
+   </figure>
+`));
+
+
+/* --- facilities --- */
+
+const facilitySection = document.querySelector(".facilities");
+
+facilitySection.insertAdjacentHTML("afterbegin", `
+   <h2 class="facilities__heading">${facilities.headline}</h2>
+`)
+
+facilities.options.forEach(facility => facilitySection.insertAdjacentHTML("beforeend", `
+   <article class="facilities__card">
+      <img src="${facility.icon}" alt="" class="facilities__icon">
+      <h3 class="facilities__heading">${facility.headline}</h3>
+      <p class="facilities__txt">${facility.text}</p>
+      <a class="facilities__link">${facility.linktext}</a>
    </article>
-   `));
+`));
 
    
 
