@@ -54,7 +54,7 @@ facilitySection.insertAdjacentHTML("afterbegin", `
 facilities.options.forEach(facility => facilitySection.insertAdjacentHTML("beforeend", `
    <article class="facilities__card">
       <img src="${facility.icon}" alt="" class="facilities__icon">
-      <h3 class="facilities__heading">${facility.headline}</h3>
+      <h3 class="facilities__card-heading">${facility.headline}</h3>
       <p class="facilities__txt">${facility.text}</p>
       <a href="#" class="facilities__link">${facility.linktext}</a>
    </article>
@@ -88,6 +88,23 @@ sites.places.forEach(places => placesContainer.insertAdjacentHTML("beforeend", `
          <a href="#" class="place-card__link">View the Site</a>
       </figcaption>
    </figure>
+`));
+
+
+/* --- advantages --- */
+
+const advantagesSection = document.querySelector(".advantages");
+
+advantagesSection.insertAdjacentHTML("afterbegin", `
+   <h2 class="advantages__heading">${advantages.headline}</h2>
+`)
+
+advantages.forEach(advantage => advantagesSection.insertAdjacentHTML("beforeend", `
+   <article class="advantages__card">
+      <img src="${advantage.icon}" alt="" class="advantages__icon">
+      <h3 class="advantages__card-heading">${advantage.headline}</h3>
+      <p class="advantages__txt">${advantage.text}</p>
+   </article>
 `));
 
    
