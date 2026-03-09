@@ -1,0 +1,43 @@
+.hero {
+   margin-block: 0 10rem;
+}
+
+.hero__fig {
+   align-items: flex-end;
+}
+
+.hero__bg-img {
+   width: 100%;
+
+   z-index: -1;
+   grid-row: 1 / 1;
+   grid-column: 1 / 1;
+}
+
+.hero__figcap {
+   background-color: var(--color-white);
+   max-width: 740px;
+   padding-block: 5rem;
+   padding-inline: 4rem 9.5rem;
+   margin-inline: 4rem;
+
+   filter: drop-shadow(4px 0 3rem #00000025);
+
+   position: relative;
+   translate: 0 50%;
+
+   grid-row: 1 / 1;
+   grid-column: 1 / 1;
+}
+
+.hero__heading {
+   font-size: 2.5rem;
+}
+.hero__heading--colored {
+   color: var(--color-primary);
+}
+
+.hero__sub-heading {
+   font-size: 20px;
+   font-weight: 500;
+}

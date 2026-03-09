@@ -9,8 +9,8 @@
 }
 
 .content-container {
-   max-width: 1320px;
-   margin-inline: max(1.25rem, (100% - 1320px) / 2);
+   max-width: 1240px;
+   margin-inline: max(1.25rem, (100% - 1240px) / 2);
 }
 
 .grid--4-col {
@@ -27,6 +27,9 @@
    grid-auto-rows: 1fr;
 }
 
+.span--all {
+   grid-column: 1 / -1;
+}
 .span--4-col {
    grid-column: auto / span 4;
 }
@@ -41,15 +44,53 @@
    grid-row: auto / span 2;
 }
 
+.gap--240px {
+   gap: 15rem;
+}
+.gap--104px {
+   gap: 6.5rem;
+}
+.gap--80px {
+   gap: 5rem;
+}
+.gap--64px {
+   gap: 4rem;
+}
+.gap--48px {
+   gap: 3rem;
+}
 .gap--40px {
    gap: 2.5rem;
+}
+.gap--32px {
+   gap: 2rem;
 }
 .gap--24px {
    gap: 1.5rem;
 }
+.gap--16px {
+   gap: 1rem;
+}
 .gap--10px {
    gap: 0.625rem;
 }
+/* 
+   10
+   16
+20
+   24
+   32
+   40
+41
+   48
+52
+64
+   80
+84
+103
+108
+   240
+*/
 
 
 

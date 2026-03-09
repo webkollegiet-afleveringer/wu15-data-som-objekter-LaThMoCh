@@ -14,9 +14,9 @@ let heroHeadlineArray = hero.headline.split(" ");
    let headlineStringPart3 = headlinePart3.map((element) => element).join(" ");
 
 let heroContent = `
-<figure class="hero__fig">
+<figure class="hero__fig grid">
    <img src="${hero.image}" alt="${hero.headline}" class="hero__bg-img">
-   <figcaption class="hero__figcap">
+   <figcaption class="hero__figcap grid gap--32px">
       <h2 class="hero__heading">${headlineStringPart1} <span class="hero__heading--colored">${headlineStringPart2}</span> ${headlineStringPart3}</h2>
       <p class="hero__sub-heading">${hero.copy}</p>
       <a href="#" class="hero__btn btn"><img src="${hero.icon}" alt="" class="btn__icon">Explore</a>
@@ -31,10 +31,12 @@ heroSection.insertAdjacentHTML("afterbegin", heroContent);
 
 const serviceSection = document.querySelector(".services");
 
+serviceSection.classList.add("content-container", "grid", "grid--3-col", "gap--40px");
+
 services.forEach(service => serviceSection.insertAdjacentHTML("beforeend", `
-   <figure class="services__fig">
+   <figure class="services__fig grid gap--80px">
       <img src="${service.illustration}" alt="${service.linktext}" class="services__img">
-      <figcaption class="services__figcap">
+      <figcaption class="services__figcap grid gap--16px">
          <h3 class="services__heading">${service.headline}</h3>
          <p class="services__txt">${service.text}</p>
          <a href="#" class="services__link">${service.linktext}</a>
@@ -47,23 +49,35 @@ services.forEach(service => serviceSection.insertAdjacentHTML("beforeend", `
 
 const facilitySection = document.querySelector(".facilities");
 
+facilitySection.classList.add("content-container", "grid", "gap--104px");
+
 facilitySection.insertAdjacentHTML("afterbegin", `
    <h2 class="facilities__heading">${facilities.headline}</h2>
-`)
 
-facilities.options.forEach(facility => facilitySection.insertAdjacentHTML("beforeend", `
-   <article class="facilities__card">
-      <img src="${facility.icon}" alt="" class="facilities__icon">
-      <h3 class="facilities__card-heading">${facility.headline}</h3>
-      <p class="facilities__txt">${facility.text}</p>
-      <a href="#" class="facilities__link">${facility.linktext}</a>
-   </article>
+   <div class="facilities__content-container grid grid--4-col gap--48px">
+
+   </div>
+`);
+
+let facilityContainer = document.querySelector(".facilities__content-container");
+
+facilities.options.forEach(facility => facilityContainer.insertAdjacentHTML("beforeend", `
+   <figure class="facilities__fig grid gap--64px">
+         <img src="${facility.icon}" alt="" class="facilities__icon">
+      <figcaption class="facilities__figcap flex">
+         <h3 class="facilities__sub-heading">${facility.headline}</h3>
+         <p class="facilities__txt">${facility.text}</p>
+         <a href="#" class="facilities__link">Show me more</a>
+      </figcaption>
+   </figure>
 `));
 
 
 /* --- sites --- */
 
 const sitesSection = document.querySelector(".sites");
+
+sitesSection.classList.add("content-container", "flex");
 
 sitesSection.insertAdjacentHTML("afterbegin", `
    <article>
@@ -72,7 +86,7 @@ sitesSection.insertAdjacentHTML("afterbegin", `
       <a href="#" class="sites__btn btn"><img src="${sites.btnicon}" alt="" class="btn__icon">Start</a>
    </article>
 
-   <div class="sites__places-container">
+   <div class="sites__places-container grid grid--3-col">
 
    </div>
 `);
@@ -95,11 +109,19 @@ sites.places.forEach(places => placesContainer.insertAdjacentHTML("beforeend", `
 
 const advantagesSection = document.querySelector(".advantages");
 
-advantagesSection.insertAdjacentHTML("afterbegin", `
-   <h2 class="advantages__heading">${advantages.headline}</h2>
-`)
+advantagesSection.classList.add("content-container");
 
-advantages.forEach(advantage => advantagesSection.insertAdjacentHTML("beforeend", `
+advantagesSection.insertAdjacentHTML("afterbegin", `
+   <h2 class="advantages__heading span--all">Our Advantages</h2>
+
+   <div class="advantages__content-container grid grid--3-col">
+   
+   </div>
+`);
+
+let advantagesContainer = document.querySelector(".advantages__content-container");
+
+advantages.forEach(advantage => advantagesContainer.insertAdjacentHTML("beforeend", `
    <article class="advantages__card">
       <img src="${advantage.icon}" alt="" class="advantages__icon">
       <h3 class="advantages__card-heading">${advantage.headline}</h3>
@@ -112,3 +134,15 @@ advantages.forEach(advantage => advantagesSection.insertAdjacentHTML("beforeend"
 
 //eksempel på at udskrive alle overskrifter i services i konsollen:
 services.forEach(service => console.log(service.headline))
+
+
+
+
+
+/* --- calling other elements --- */
+
+/* --- main --- */
+
+const main = document.querySelector("main");
+
+main.classList.add("grid", "gap--240px");

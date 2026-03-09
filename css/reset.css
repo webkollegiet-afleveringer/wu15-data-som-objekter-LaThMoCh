@@ -28,9 +28,26 @@ blockquote {
 
 /* 3. Standard fontindstillinger */
 body {
-    line-height: 1.5;
-    font-family: 'Inter', sans-serif;
+    position: relative;
+    height: auto;
+
+    /* line-height: 1.5; */
+    font-family: 'Montserrat', sans-serif;
     -webkit-font-smoothing: antialiased;
+    font-weight: 500;
+    color: #797979;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    /* line-height: 1.5; */
+    font-family: 'Merriweather', serif;
+    -webkit-font-smoothing: antialiased;
+    color: #000000;
 }
 
 /* 4. Fjern listestil */
