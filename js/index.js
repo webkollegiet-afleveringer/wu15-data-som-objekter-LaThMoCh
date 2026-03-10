@@ -109,12 +109,12 @@ sites.places.forEach(places => placesContainer.insertAdjacentHTML("beforeend", `
 
 const advantagesSection = document.querySelector(".advantages");
 
-advantagesSection.classList.add("content-container");
+advantagesSection.classList.add("content-container", "grid", "gap--104px");
 
 advantagesSection.insertAdjacentHTML("afterbegin", `
    <h2 class="advantages__heading span--all">Our Advantages</h2>
 
-   <div class="advantages__content-container grid grid--3-col">
+   <div class="advantages__content-container grid grid--3-col gap--40px">
    
    </div>
 `);
@@ -122,13 +122,19 @@ advantagesSection.insertAdjacentHTML("afterbegin", `
 let advantagesContainer = document.querySelector(".advantages__content-container");
 
 advantages.forEach(advantage => advantagesContainer.insertAdjacentHTML("beforeend", `
-   <article class="advantages__card">
+   <figure class="advantages__fig grid gap--64px">
       <img src="${advantage.icon}" alt="" class="advantages__icon">
-      <h3 class="advantages__card-heading">${advantage.headline}</h3>
-      <p class="advantages__txt">${advantage.text}</p>
-   </article>
+      <figcaption class="advantages__figcap flex gap--24px">
+         <h3 class="advantages__heading">${advantage.headline}</h3>
+         <p class="advantages__txt">${advantage.text}</p>
+      </figcaption>
+   </figure>
 `));
 
+
+/* --- footer --- */
+
+const footer = document.querySelector(".footer");
    
 
 

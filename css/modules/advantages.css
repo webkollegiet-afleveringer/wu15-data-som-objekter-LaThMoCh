@@ -1,0 +1,9 @@
+.advantages__figcap {
+   flex-direction: column;
+}
+
+.advantages__txt {
+   font-size: 14px;
+
+   margin-block: auto 0;
+}
