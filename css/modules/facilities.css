@@ -1,7 +1,3 @@
-.facilities__content-container {
-   /* align-items: stretch; */
-}
-
 .facilities__icon {
    width: 2rem;
    height: 2rem;
@@ -16,6 +12,8 @@
 .facilities__fig {
    height: 100%;
    grid-template-rows: 2rem;
+
+   align-content: stretch;
 }
 .facilities__figcap {
    height: 100%;

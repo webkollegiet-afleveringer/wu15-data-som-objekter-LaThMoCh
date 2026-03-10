@@ -2,10 +2,14 @@
    display: grid;
    justify-items: flex-start;
    align-items: flex-start;
+   align-content: flex-start;
 }
 
 .flex {
    display: flex;
+   justify-items: flex-start;
+   align-items: flex-start;
+   align-content: flex-start;
 }
 
 .content-container {

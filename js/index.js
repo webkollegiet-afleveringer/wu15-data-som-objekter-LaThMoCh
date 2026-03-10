@@ -77,16 +77,16 @@ facilities.options.forEach(facility => facilityContainer.insertAdjacentHTML("bef
 
 const sitesSection = document.querySelector(".sites");
 
-sitesSection.classList.add("content-container", "flex");
+sitesSection.classList.add("content-container", "grid", "grid--3-col", "gap--104px");
 
 sitesSection.insertAdjacentHTML("afterbegin", `
-   <article>
+   <article class="sites__article grid gap--40px">
       <h2 class="sites__heading">${sites.headline}</h2>
       <p class="sites__txt">${sites.text}</p>
       <a href="#" class="sites__btn btn"><img src="${sites.btnicon}" alt="" class="btn__icon">Start</a>
    </article>
 
-   <div class="sites__places-container grid grid--3-col">
+   <div class="sites__places-container span--2-col grid grid--3-col gap--48px">
 
    </div>
 `);
@@ -94,9 +94,9 @@ sitesSection.insertAdjacentHTML("afterbegin", `
 const placesContainer = document.querySelector(".sites__places-container");
 
 sites.places.forEach(places => placesContainer.insertAdjacentHTML("beforeend", `
-   <figure class="sites__place-card place-card">
+   <figure class="sites__place-card place-card grid gap--24px">
       <img src="${places.img}" alt="" class="place-card__img">
-      <figcaption>
+      <figcaption class="place-card__caption grid gap--10px">
          <h3 class="place-card__name">${places.name}</h3>
          <p class="place-card__city">${places.city}</p>
          <a href="#" class="place-card__link">View the Site</a>
