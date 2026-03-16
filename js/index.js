@@ -134,7 +134,39 @@ advantages.forEach(advantage => advantagesContainer.insertAdjacentHTML("beforeen
 
 /* --- footer --- */
 
-const footer = document.querySelector(".footer");
+const footerSection = document.querySelector(".footer");
+
+footerSection.insertAdjacentHTML("afterbegin", `
+   <div class="content-container grid grid--3-col gap--80px">
+      <figure class="footer__fig grid gap--16px">
+         <h1 class="footer__logo">${footer.logo}</h1>
+         <figcaption class="footer__figcap">
+            <p>${footer.catchphrase}</p>
+         </figcaption>
+      </figure>
+
+      <div class="footer__nav-container span--2-col grid grid--3-col">
+         ${footer.menus.map(menu => `
+            <nav class="footer__nav grid gap--24px">
+               <h2>${menu.headline}</h2>
+               <menu class="grid gap--24px">
+                  ${menu.menuItem.map(item => `<li>${item}</li>`).join('')}
+               </menu>
+            </nav>
+         `).join('')}
+      </div>
+
+      <div class="footer__bottom-bar span--all flex">
+         <small>${footer.copyright}</small>
+
+         <nav>
+            <menu class="flex gap--48px">
+               ${footer.bottomMenu.map(botItem => `<li>${botItem}</li>`).join('')}
+            </menu>
+         </nav>
+      </div>
+   </div>
+`);
    
 
 

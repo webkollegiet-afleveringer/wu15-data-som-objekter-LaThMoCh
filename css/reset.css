@@ -19,6 +19,7 @@ h6,
 p,
 ul,
 ol,
+menu,
 figure,
 figcaption,
 blockquote {
@@ -52,7 +53,8 @@ h6 {
 
 /* 4. Fjern listestil */
 ul,
-ol {
+ol,
+menu {
     list-style: none;
 }
 
