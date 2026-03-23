@@ -1,0 +1,22 @@
+.btn {
+   max-width: max-content;
+
+   border: none;
+   /* border-radius: 10rem; */
+   background-color: var(--color-primary);
+
+   padding-block: 0.75rem;
+   padding-inline: 2.5rem;
+
+   color: var(--color-white);
+   /* font-size: var(--txt-size-s); */
+   font-size: 18px;
+   font-weight: 700;
+   /* text-transform: uppercase; */
+   text-box: trim-both cap alphabetic;
+   
+   display: flex;
+   align-items: center;
+   gap: 0.5rem;
+}
+

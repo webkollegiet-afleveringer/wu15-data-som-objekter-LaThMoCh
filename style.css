@@ -1,0 +1,12 @@
+@import url(css/reset.css);
+@import url(css/layout-style.css);
+@import url(css/base-style.css);
+
+@import url(css/modules/buttons.css);
+@import url(css/modules/footer.css);
+
+@import url(css/modules/hero.css);
+@import url(css/modules/sevices.css);
+@import url(css/modules/facilities.css);
+@import url(css/modules/sites.css);
+@import url(css/modules/advantages.css);

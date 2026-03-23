@@ -1,0 +1,37 @@
+.facilities__icon {
+   width: 2rem;
+   height: 2rem;
+   aspect-ratio: 1 / 1;
+   overflow: hidden;
+   object-fit: contain;
+
+   justify-items: center;
+   align-content: center;
+}
+
+.facilities__fig {
+   height: 100%;
+   grid-template-rows: 2rem;
+
+   align-content: stretch;
+}
+.facilities__figcap {
+   height: 100%;
+   flex-direction: column;
+}
+
+.facilities__sub-heading {
+   margin-block: 0 2rem;
+}
+
+.facilities__txt {
+   margin-block: 0 1rem;
+}
+
+.facilities__link {
+   color: var(--color-primary);
+   font-size: 18px;
+   font-weight: 700;
+
+   margin-block: auto 0;
+}

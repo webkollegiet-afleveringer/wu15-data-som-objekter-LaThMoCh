@@ -1,0 +1,14 @@
+.services__heading {
+   font-size: 24px;
+   font-weight: 700;
+}
+
+.services__txt {
+   font-size: 1rem;
+}
+
+.services__link {
+   color: var(--color-primary);
+   font-size: 18px;
+   font-weight: 700;
+}

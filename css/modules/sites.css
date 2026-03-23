@@ -1,0 +1,21 @@
+.sites__txt {
+   font-size: 18px;
+   font-weight: 400;
+}
+
+.place-card__img {
+   aspect-ratio: 230 / 418;
+   object-fit: cover;
+}
+
+.place-card__name {
+   font-size: 24px;
+}
+.place-card__city {
+   font-size: 14px;
+   font-weight: 400;
+}
+.place-card__link {
+   font-size: 18px;
+   color: var(--color-primary);
+}

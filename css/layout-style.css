@@ -1,0 +1,110 @@
+.grid {
+   display: grid;
+   justify-items: flex-start;
+   align-items: flex-start;
+   align-content: flex-start;
+}
+
+.flex {
+   display: flex;
+   justify-items: flex-start;
+   align-items: flex-start;
+   align-content: flex-start;
+}
+
+.content-container {
+   max-width: 1240px;
+   margin-inline: max(1.25rem, (100% - 1240px) / 2);
+}
+
+.grid--4-col {
+   grid-template-columns: repeat(4, 1fr);
+}
+.grid--3-col {
+   grid-template-columns: repeat(3, 1fr);
+}
+.grid--2-col {
+   grid-template-columns: 1fr 1fr;
+}
+
+.grid--fixed-row-height {
+   grid-auto-rows: 1fr;
+}
+
+.span--all {
+   grid-column: 1 / -1;
+}
+.span--4-col {
+   grid-column: auto / span 4;
+}
+.span--3-col {
+   grid-column: auto / span 3;
+}
+.span--2-col {
+   grid-column: auto / span 2;
+}
+
+.span--2-row {
+   grid-row: auto / span 2;
+}
+
+.gap--240px {
+   gap: 15rem;
+}
+.gap--104px {
+   gap: 6.5rem;
+}
+.gap--80px {
+   gap: 5rem;
+}
+.gap--64px {
+   gap: 4rem;
+}
+.gap--48px {
+   gap: 3rem;
+}
+.gap--40px {
+   gap: 2.5rem;
+}
+.gap--32px {
+   gap: 2rem;
+}
+.gap--24px {
+   gap: 1.5rem;
+}
+.gap--16px {
+   gap: 1rem;
+}
+.gap--10px {
+   gap: 0.625rem;
+}
+/* 
+   10
+   16
+20
+   24
+   32
+   40
+41
+   48
+52
+   64
+   80
+84
+103
+108
+   240
+*/
+
+
+
+
+@media screen and (width < 1100px) {
+   .grid--2-col {
+      grid-template-columns: 1fr;
+   }
+   
+   .grid--4-col {
+      grid-template-columns: 1fr;
+   }
+}

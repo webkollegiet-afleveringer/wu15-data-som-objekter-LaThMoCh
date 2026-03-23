@@ -1,0 +1,46 @@
+.footer {
+   background-color: var(--color-light-grey);
+
+   padding-block: 6rem 4rem;
+}
+
+.footer__logo {
+   font-size: 24px;
+}
+.footer__figcap {
+   font-family: "Merriweather", serif;
+   font-size: 48px;
+   color: black;
+   font-weight: 700;
+
+   word-spacing: 100vw;
+}
+
+.footer__nav-container {
+   width: 100%;
+}
+
+.footer__nav {
+   font-size: 14px;
+   color: black;
+   font-weight: 400;
+}
+.footer__nav h2 {
+   font-size: 18px;
+}
+
+.footer__bottom-bar {
+   justify-content: space-between;
+
+   border-block-start: 1px solid rgba(0, 0, 0, 0.235);
+   padding-block: 2rem 0;
+   width: 100%;
+
+   font-size: 14px;
+   color: black;
+   font-weight: 400;
+
+   & small {
+      font-size: inherit;
+   }
+}
